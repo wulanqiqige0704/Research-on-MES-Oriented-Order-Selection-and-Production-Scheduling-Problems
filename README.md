@@ -1,15 +1,13 @@
-# 第3章 MPS 订单接受建议
+# 第4章 MES 在线班次配置
 
-- `model.py`：参数、六种到达组合概率、期末清算函数 W0；
-- `value_iteration.py`：有限时域 MDP 逆向递推 T_dec 步（无 ε 收敛）；
-- `threshold_extract.py`：二维接受域与总产能阈值数值观察；
-- `experiments.py`：1,000 次蒙特卡洛，输出表3-6、表3-8~3-10；
-- `diagnostics.py`：值函数离散凹性、(C1) 一步报酬检验、接受域上集性质、表3-7 定性对比。
-
-运行：
+- `ctmc.py`：单产线 M/M/1/K 速率矩阵（演示；完整版需多产线状态映射）；
+- `uniformization.py`：均匀化速率、泊松截断、瞬态分布；
+- `vns.py`：VNS 主算法与结构化 Shaking；
+- `sa_baseline.py`：SA+仿真、SA+均匀化两种对照；
+- `experiments.py`：稳定/激增演示实例。
 
 ```bash
-python -m chapter3_mps_mdp.experiments --runs 1000
+python -m chapter4_mes_shift.experiments
 ```
 
-注意：本模块输出的是“订单接受建议阈值”，不是第5章的“重调度触发阈值”。
+注意：演示实例输出仅用于验证代码流程；论文表4-9/4-10 的数值需接入企业原始数据与完整 CTMC 评估器。
