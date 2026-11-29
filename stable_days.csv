@@ -1,0 +1,7 @@
+day_id,slot,order_type,processing_slots,arrival_lambda,machine_id
+SO1,0,0,4,1.8,1
+SO1,1,1,6,1.5,2
+SO1,2,0,4,2.1,1
+SO2,0,0,4,1.9,1
+SO2,1,0,4,1.7,2
+SO2,2,1,6,1.4,1
