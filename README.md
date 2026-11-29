@@ -1,12 +1,12 @@
-# 第5章 MES 外生扰动重调度
+# 第6章 MES 可靠性驱动维护—调度联合优化
 
-- `lspi.py`：LSPI 离线学习；
-- `trigger_threshold.py`：重调度触发阈值表（字段 `trigger_threshold`）；
-- `right_shift.py`、`local_exchange.py`、`rush_insert.py`：三类局部修复；
-- `experiments.py`：合成场景演示。
+- `reliability.py`：威布尔可靠度、贝叶斯更新、系统可靠性；
+- `mocchvql.py`：DT-MOCCHVQL 骨架（协同进化外层 + 超体积 Q 学习调参）；
+- `baselines.py`：MOPSO、NSGA-II 简化基准；
+- `experiments.py`：玩具双目标演示。
 
 ```bash
-python -m chapter5_rescheduling.experiments
+python -m chapter6_dt_mocchvql.experiments
 ```
 
-注意：离线层不重复第3章 MPS 订单接受决策；论文表5-16 的数值见 `docs/paper_reference_values.md`，本脚本只演示算法流程，不冒充论文结果。
+注意：HV 参考点真实案例 `(0,0)`、标准测试集 `(2,2,2)`；本演示用玩具目标函数，论文表6-10 数值见 `docs/paper_reference_values.md`。
