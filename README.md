@@ -1,13 +1,12 @@
-# 第4章 MES 在线班次配置
+# 第5章 MES 外生扰动重调度
 
-- `ctmc.py`：单产线 M/M/1/K 速率矩阵（演示；完整版需多产线状态映射）；
-- `uniformization.py`：均匀化速率、泊松截断、瞬态分布；
-- `vns.py`：VNS 主算法与结构化 Shaking；
-- `sa_baseline.py`：SA+仿真、SA+均匀化两种对照；
-- `experiments.py`：稳定/激增演示实例。
+- `lspi.py`：LSPI 离线学习；
+- `trigger_threshold.py`：重调度触发阈值表（字段 `trigger_threshold`）；
+- `right_shift.py`、`local_exchange.py`、`rush_insert.py`：三类局部修复；
+- `experiments.py`：合成场景演示。
 
 ```bash
-python -m chapter4_mes_shift.experiments
+python -m chapter5_rescheduling.experiments
 ```
 
-注意：演示实例输出仅用于验证代码流程；论文表4-9/4-10 的数值需接入企业原始数据与完整 CTMC 评估器。
+注意：离线层不重复第3章 MPS 订单接受决策；论文表5-16 的数值见 `docs/paper_reference_values.md`，本脚本只演示算法流程，不冒充论文结果。
